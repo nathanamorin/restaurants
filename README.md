@@ -7,6 +7,7 @@
 ## Table of Contents
 
 - [Broad Ripple](#broad-ripple)
+- [Near Northside](#near-northside)
 - [Irvington](#irvington)
 - [Fountain Square / Near Southside](#fountain-square--near-southside)
 - [South Side](#south-side)
@@ -39,9 +40,22 @@
 
 ---
 
+## Near Northside
+
+- [ ] **[Jamaican Breeze Sports Bar & Grill](https://www.google.com/maps/search/Jamaican+Breeze+Sports+Bar+%26+Grill+4189+N+Keystone+Ave+Indianapolis+IN)** — 4189 N Keystone Ave, Indianapolis, IN 46205
+  Jerk chicken, oxtail, and spices sourced straight from Jamaica — a rare Caribbean option for the group.
+
+- [ ] **[Marrakesh Moroccan Cuisine & Bar](https://www.google.com/maps/search/Marrakesh+Moroccan+Cuisine+%26+Bar+4923+N+College+Ave+Indianapolis+IN)** — 4923 N College Ave, Indianapolis, IN 46205
+  Family-owned Moroccan spot with tagines, lamb lollipops, mint tea, and a full cocktail bar.
+
+- [ ] **[Wisanggeni Pawon](https://www.google.com/maps/search/Wisanggeni+Pawon+2450+E+71st+St+Indianapolis+IN)** — 2450 E 71st St, Indianapolis, IN
+  A rare dedicated Indonesian restaurant for the area.
+
+---
+
 ## Irvington
 
-- [] **[Strange Bird](https://www.google.com/maps/search/Strange+Bird+128+S+Audubon+Rd+Indianapolis+IN)** — 128 S Audubon Rd, Indianapolis, IN 46219
+- [] **[Strange Bird (open for dinner, not lunch)](https://www.google.com/maps/search/Strange+Bird+128+S+Audubon+Rd+Indianapolis+IN)** — 128 S Audubon Rd, Indianapolis, IN 46219
   Japanese ramen — loved the ramen with stir-fry vegetables.
 
 ---
@@ -57,11 +71,17 @@
 - [ ] **[World Famous HotBoys](https://www.google.com/maps/search/World+Famous+HotBoys+1004+Virginia+Ave+Indianapolis+IN)** — 1004 Virginia Ave, Indianapolis, IN 46203
   Fried chicken sandwich — spicy and good.
 
+- [ ] **[Greek Islands Restaurant](https://www.google.com/maps/search/Greek+Islands+Restaurant+906+S+Meridian+St+Indianapolis+IN)** — 906 S Meridian St, Indianapolis, IN 46225
+  Indy's oldest Greek restaurant (since 1987), family-owned — walking distance from Lilly, gyros and Greek classics.
+
+- [ ] **[Shapiro's Delicatessen](https://www.google.com/maps/search/Shapiro%27s+Delicatessen+808+S+Meridian+St+Indianapolis+IN)** — 808 S Meridian St, Indianapolis, IN 46225
+  Indy institution since 1905 — classic Jewish deli fare (corned beef, matzo ball soup), walking distance from Lilly.
+
 ---
 
 ## South Side
 
-- [ ] **[Hyderabad House](https://www.google.com/maps/search/Hyderabad+House+5145+Noggle+Way+Indianapolis+IN)** — 5145 Noggle Way #102, Indianapolis, IN 46237
+- [x] **[Hyderabad House](https://www.google.com/maps/search/Hyderabad+House+5145+Noggle+Way+Indianapolis+IN)** — 5145 Noggle Way #102, Indianapolis, IN 46237
   Authentic Hyderabadi Indian cuisine — biryani, curries, and more on the south side.
 
 - [ ] **[The Besties' Table](https://www.google.com/maps/search/The+Besties%27+Table+4022+Shelby+St+Indianapolis+IN)** — 4022 Shelby St, Indianapolis, IN 46227
@@ -84,6 +104,12 @@
 
 - [ ] **[Thai Bliss](https://www.google.com/maps/search/Thai+Bliss+5335+E+Southport+Rd+Indianapolis+IN)** — 5335 E Southport Rd Suite 600, Indianapolis, IN 46237
   Locally owned Thai spot on the south side — curries, fried rice, and spring rolls in a casual setting.
+
+- [ ] **[Yollie's Filipino Kitchen (only serving catering now)](https://www.google.com/maps/search/Yollie%27s+Filipino+Kitchen+4141+S+East+St+Indianapolis+IN)** — 4141 S East St, Indianapolis, IN
+  Filipino comfort food — adobo, lumpia, and pancit in a casual south side setting.
+
+- [ ] **[IMBI Restaurant](https://www.google.com/maps/search/IMBI+Restaurant+7624+S+Meridian+St+Indianapolis+IN)** — 7624 S Meridian St, Indianapolis, IN
+  Malaysian menu with Thai, Chinese, and Burmese influences — a rare Southeast Asian option on the south side.
 
 ---
 
@@ -118,6 +144,12 @@
 - [ ] **[Koyo Ramen](https://www.google.com/maps/search/Koyo+Ramen+850+Massachusetts+Ave+Indianapolis+IN)** — 850 Massachusetts Ave, Indianapolis, IN 46202 *(Bottleworks)*
   Opened March 2026. Japanese ramen from owners who immigrated from Fukuoka — easy, casual team lunch option.
 
+- [ ] **[Ali'i Poke](https://www.google.com/maps/search/Alii+Poke+910+W+10th+St+Indianapolis+IN)** — 910 W 10th St Suite 4, Indianapolis, IN 46202
+  Hawaiian-style poke bowls near downtown/IUPUI — fresh, customizable, and easy for a quick team lunch.
+
+- [ ] **[The Rathskeller](https://www.google.com/maps/search/The+Rathskeller+401+E+Michigan+St+Indianapolis+IN)** — 401 E Michigan St, Indianapolis, IN 46204
+  Historic German biergarten in the 19th-century Athenaeum building — sauerbraten, rouladen, and wurst, plus a beer garden for group gatherings.
+
 ---
 
 ## Castleton
@@ -133,6 +165,12 @@
 
 - [ ] **[AKA-ONI Japanese BBQ AYCE](https://www.google.com/maps/search/AKA-ONI+Japanese+BBQ+6001+E+86th+St+Indianapolis+IN+46250)** — 6001 E 86th St, Indianapolis, IN 46250
   All-you-can-eat Japanese BBQ restaurant — great for groups to cook together at the table.
+
+- [ ] **[Tapas Ñ – Taste of Spain](https://www.google.com/maps/search/Tapas+Taste+of+Spain+8215+Center+Run+Dr+Indianapolis+IN)** — 8215 Center Run Dr, Indianapolis, IN 46250
+  Indy's original tapas bar — pintxos, paella, and sangria, great for a shareable group dinner.
+
+- [ ] **[HAN Korean BBQ & Hot Pot](https://www.google.com/maps/search/HAN+Korean+BBQ+%26+Hot+Pot+6342+E+82nd+St+Indianapolis+IN)** — 6342 E 82nd St, Indianapolis, IN 46250
+  Tablet-order, all-you-can-eat hot pot plus Korean BBQ — a different table-cooking concept from the AYCE spot above.
 
 ---
 
@@ -156,6 +194,18 @@
 
 - [x] **[KTown Korean BBQ](https://g.co/kgs/iq3hhu5)** — 9350 Michigan Road, Indianapolis, IN 46268
   Team members cook together at the table — excellent for team building.
+
+- [ ] **[Machu Picchu Peruvian Restaurant](https://www.google.com/maps/search/Machu+Picchu+Peruvian+Restaurant+5356+W+38th+St+Indianapolis+IN)** — 5356 W 38th St, Indianapolis, IN 46254
+  Highly rated Peruvian spot on the northwest side — ceviche and other South American specialties.
+
+- [ ] **[Havana Cafe](https://www.google.com/maps/search/Havana+Cafe+3839+Moller+Rd+Indianapolis+IN)** — 3839 Moller Rd, Indianapolis, IN 46254
+  Widely regarded as the most authentic Cuban food in Indy — classic sandwiches and Cuban plates.
+
+- [ ] **[Eko Restaurant & Lounge](https://www.google.com/maps/search/Eko+Restaurant+%26+Lounge+3661+W+86th+St+Indianapolis+IN)** — 3661 W 86th St, Indianapolis, IN 46278
+  Nigerian and Ghanaian cuisine — jollof rice, egusi soup, and fufu, a rare West African option for the group.
+
+- [ ] **[Che Chori](https://www.google.com/maps/search/Che+Chori+3124+W+16th+St+Indianapolis+IN)** — 3124 W 16th St, Indianapolis, IN
+  Argentinian sandwich shop featured on Diners, Drive-Ins and Dives — house-made chorizo, choripanes, and 15+ empanada flavors.
 
 ---
 
