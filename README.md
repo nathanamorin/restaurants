@@ -17,6 +17,7 @@
 - [Northwest Side](#northwest-side)
 - [Westfield](#westfield)
 - [Carmel](#carmel)
+- [Zionsville](#zionsville)
 - [Activities](#activities)
 
 ---
@@ -150,6 +151,15 @@
 - [ ] **[The Rathskeller](https://www.google.com/maps/search/The+Rathskeller+401+E+Michigan+St+Indianapolis+IN)** — 401 E Michigan St, Indianapolis, IN 46204
   Historic German biergarten in the 19th-century Athenaeum building — sauerbraten, rouladen, and wurst, plus a beer garden for group gatherings.
 
+- [ ] **[Piedra Mexican Steakhouse](https://www.google.com/maps/search/Piedra+Mexican+Steakhouse+820+Massachusetts+Ave+Indianapolis+IN)** — 820 Massachusetts Ave, Indianapolis, IN 46202 *(Bottleworks)*
+  Opened Oct 2025. Upscale Mexican steakhouse serving brunch, lunch, and dinner — from the owners of Verde Flavors of Mexico.
+
+- [ ] **[Dean's Steak & Seafood](https://www.google.com/maps/search/Dean%27s+Steak+%26+Seafood+10+S+West+St+Indianapolis+IN)** — 10 S West St, Indianapolis, IN 46204 *(JW Marriott)*
+  Opened Nov 2025. Modern steakhouse with prime and Wagyu cuts, an oyster bar, and a standout cocktail list (5.0 on Tripadvisor, 25 reviews) — one for a special team dinner.
+
+- [ ] **[Pho 4V](https://www.google.com/maps/search/Pho+4V+621+Fort+Wayne+Ave+Indianapolis+IN)** — 621 Fort Wayne Ave, Indianapolis, IN 46204
+  Newly opened and billed as the first authentic Vietnamese spot downtown — beef pho, vermicelli bowls, bun cha (5.0 on Yelp, 7 reviews). Closed Mondays.
+
 ---
 
 ## Castleton
@@ -187,6 +197,9 @@
 
 - [ ] **[Vicious Biscuit](https://www.google.com/maps/search/Vicious+Biscuit+8711+E+106th+St+Fishers+IN)** — 8711 E 106th St Suite 110, Fishers, IN 46038
   Indiana debut (opened Jan 2026) of the Southern biscuit-centric breakfast/brunch chain — good for a team breakfast outing.
+
+- [ ] **[Clutch Kitchen](https://www.google.com/maps/search/Clutch+Kitchen+9713+District+North+Dr+Fishers+IN)** — 9713 District North Dr Suite 1210, Fishers, IN 46037 *(inside Sun King Fishers)*
+  Opened Jan 2026 and run by MasterChef Season 11 winner Kelsey Murphy. Game-day style menu (limited for now) in the Yard at Fishers District.
 
 ---
 
@@ -229,6 +242,13 @@
 
 - [ ] **[Slapfish](https://www.google.com/maps/search/Slapfish+11505+Illinois+St+Carmel+IN)** — 11505 Illinois St Suite 110, Carmel, IN 46032
   Fast-casual seafood concept (4th Indiana location) at Carmel's Market District — easy, casual team lunch spot.
+
+---
+
+## Zionsville
+
+- [ ] **[Niku Kitchen.Sushi.Bar](https://www.google.com/maps/search/Niku+Kitchen+Sushi+Bar+11543+Sylo+Xing+Zionsville+IN)** — 11543 Sylo Xing, Zionsville, IN 46077
+  Opened 2026 in the Sylo Crossing development on the Zionsville/Carmel border. Upscale Japanese with omakase and "land and sea" plates (4.4 on Yelp, 20 reviews).
 
 ---
 
